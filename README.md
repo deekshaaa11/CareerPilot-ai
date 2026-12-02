@@ -1,6 +1,6 @@
-# CareerPilot AI — Intelligent Career & Placement Preparation Platform
+# CareerPlot AI — Intelligent Career & Placement Preparation Platform
 
-CareerPilot AI is a full-stack career readiness and technical placement preparation platform featuring JWT-authenticated accounts, PDF resume auditing, Technical & HR mock interview coaching, career role recommendations, and a progress dashboard.
+CareerPlot AI is a full-stack career readiness and technical placement preparation platform featuring JWT-authenticated accounts, PDF resume auditing, Technical & HR mock interview coaching, career role recommendations, and a progress dashboard.
 
 ## Repository Structure
 
@@ -22,7 +22,7 @@ CareerPilot AI is a full-stack career readiness and technical placement preparat
 │           ├── entity/         # JPA entities mapped to MySQL tables
 │           ├── exception/      # GlobalExceptionHandler
 │           ├── repository/     # Spring Data JPA repositories
-│           └── service/        # CareerPilotService, PdfExtractorService (PDFBox), AiAnalysisService
+│           └── service/        # CareerPlotService, PdfExtractorService (PDFBox), AiAnalysisService
 ├── index.html
 ├── package.json
 └── .env.example
