@@ -1,6 +1,6 @@
-# CareerPlot AI — Intelligent Career & Placement Preparation Platform
+# CareerPilot AI — Intelligent Career & Placement Preparation Platform
 
-CareerPlot AI is a full-stack career readiness and technical placement preparation platform featuring JWT-authenticated accounts, PDF resume auditing, Technical & HR mock interview coaching, career role recommendations, and a progress dashboard.
+CareerPilot AI is a full-stack career readiness and technical placement preparation platform featuring JWT-authenticated accounts, PDF resume auditing, Technical & HR mock interview coaching, career role recommendations, and a progress dashboard.
 
 ## Repository Structure
 
